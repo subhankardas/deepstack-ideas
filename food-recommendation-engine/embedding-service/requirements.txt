@@ -1,0 +1,6 @@
+confluent-kafka
+SQLAlchemy
+psycopg2-binary
+fastapi
+uvicorn
+requests
